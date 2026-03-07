@@ -7,39 +7,43 @@ body{
     margin: 0;
 }
 
-header{
-    background-color: #684E32;
-    text-align: left;
-    border-style: inset;
-    color: white;
-}
-
-ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
+#navbar {
+  position: sticky;
+  top: 0;
   overflow: hidden;
+  background-color: #684E32;
+  text-align: left;
+  border-style: outset;
+  color: white;
+  transition-duration: 0.4s;
 }
 
-ul li {
+#navbar a {
+  transition-duration: 0.4s;
   float: left;
-  border-right:2px solid #bbbbbb;
-}
-
-ul li a {
   display: block;
   color: white;
   text-align: center;
-  padding: 14px 16px;
+  padding: 12px 14px;
   text-decoration: none;
-  transition: 0.4s;
+  border-right: 3px dotted white;
 }
 
-ul li a:hover:not(.active) {
+#navbar a:hover {
   background-color: #D4A373;
+  color: black;
 }
 
-ul li a.active {
-  background-color: #D8C99B;
+#navbar a.active {
+  background-color: #D6B687;
+  color: black;
 }
 
+.tittles{
+    color: #684E32;
+    border: 2px inset #684E32;
+    border-radius: 5px;
+    padding: 10px;
+    width: fit-content;
+    background-color: #D8C99B;
+}
