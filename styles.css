@@ -2,6 +2,11 @@ hmtl{
     scroll-behavior: smooth;
 }
 
+body{
+    background-color: #D6B687;
+    margin: 0;
+}
+
 header{
     background-color: #684E32;
     text-align: left;
@@ -27,6 +32,7 @@ ul li a {
   text-align: center;
   padding: 14px 16px;
   text-decoration: none;
+  transition: 0.4s;
 }
 
 ul li a:hover:not(.active) {
@@ -37,7 +43,3 @@ ul li a.active {
   background-color: #D8C99B;
 }
 
-body{
-    background-color: #D6B687;
-    margin: 0;
-}
